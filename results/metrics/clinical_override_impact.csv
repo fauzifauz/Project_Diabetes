@@ -1,0 +1,4 @@
+Model,Sensitivity_Before,Sensitivity_After_Override,Delta_Sensitivity,Rescued_True_Positives (Pasien Diselamatkan),False_Negatives_Reduced,Final_Specificity
+LightGBM,69.29%,80.41%,+11.12%,189,189,76.80%
+CatBoost,69.82%,80.41%,+10.59%,180,180,76.78%
+XGBoost,71.35%,81.94%,+10.59%,180,180,76.54%

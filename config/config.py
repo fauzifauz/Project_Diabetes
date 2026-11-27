@@ -95,5 +95,8 @@ MODEL_PATHS = {
     "experiment_config": MODELS_DIR / "experiment_config.json",
     "model_comparison": METRICS_DIR / "model_comparison.csv",
     "experiment_b_comparison": METRICS_DIR / "experiment_b_ablation_comparison.csv",
+    "clinical_statistics": METRICS_DIR / "clinical_diagnostic_statistics.csv",
+    "clinical_override_impact": METRICS_DIR / "clinical_override_impact.csv",
+    "clinical_risk_stratification": METRICS_DIR / "clinical_risk_stratification.csv",
     "report_markdown": REPORTS_DIR / "experiment_report.md"
 }
